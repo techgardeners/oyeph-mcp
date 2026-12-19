@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.oyeph/public-library",
+  "title": "¡oyePH! Panama Property Owner Library",
+  "description": "Search Panama's condominium laws, articles, owner guides and public building directory.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oyeph.com/en/mcp",
+  "icons": [{"src": "https://oyeph.com/icon-large.png", "mimeType": "image/png", "sizes": ["512x512"]}],
+  "repository": {"source": "github", "url": "https://github.com/techgardeners/oyeph-mcp"},
+  "remotes": [{"type": "streamable-http", "url": "https://oyeph.com/mcp"}]
+}
