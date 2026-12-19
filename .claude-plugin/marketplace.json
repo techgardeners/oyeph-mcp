@@ -1,0 +1,16 @@
+{
+  "name": "oyeph",
+  "owner": {
+    "name": "Tech Gardeners"
+  },
+  "plugins": [
+    {
+      "name": "oyeph",
+      "source": "./",
+      "description": "Search Panama's condominium laws, articles, owner guides and public building directory."
+    }
+  ],
+  "metadata": {
+    "description": "Search Panama's condominium laws, articles, owner guides and public building directory."
+  }
+}

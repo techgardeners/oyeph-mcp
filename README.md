@@ -6,6 +6,8 @@ This repository documents the **hosted, read-only MCP server**. It contains the 
 
 [Set up in English](https://oyeph.com/en/mcp) · [Configurar en español](https://oyeph.com/es/mcp) · [ChatGPT](https://oyeph.com/en/mcp/chatgpt) · [Claude](https://oyeph.com/en/mcp/claude) · [Other clients](https://oyeph.com/en/mcp/config)
 
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.oyeph%2Fpublic-library/versions/1.0.0) · [MCP Marketplace](https://mcp-marketplace.io/server/oyeph-panama-property-owner-library)
+
 ## Connect
 
 Use **https://oyeph.com/mcp** as a remote Streamable HTTP server. Leave authentication blank. No API key or ¡oyePH! account is required.
@@ -28,6 +30,25 @@ For clients that use `mcpServers`, merge this entry into your existing configura
 ```sh
 claude mcp add --transport http oyeph https://oyeph.com/mcp
 ```
+
+Alternatively, install the plugin in Claude Code from the project’s own marketplace. Choose one connection method to avoid duplicate tools.
+
+```sh
+claude plugin marketplace add techgardeners/oyeph-mcp
+claude plugin install oyeph@oyeph
+```
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/techgardeners/oyeph-mcp
+```
+
+The extension registers the remote endpoint via `httpUrl`. Check it with `gemini mcp list`.
+
+### Cursor
+
+Merge the `oyeph` entry in [mcp.json](mcp.json) into your project's `.cursor/mcp.json`. Enable the server under MCP settings.
 
 ### Codex
 

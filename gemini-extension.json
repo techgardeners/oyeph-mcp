@@ -1,0 +1,10 @@
+{
+  "name": "oyeph",
+  "version": "1.0.0",
+  "description": "Search Panama's condominium laws, articles, owner guides and public building directory.",
+  "mcpServers": {
+    "oyeph": {
+      "httpUrl": "https://oyeph.com/mcp"
+    }
+  }
+}

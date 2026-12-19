@@ -1,0 +1,17 @@
+{
+  "name": "oyeph",
+  "version": "1.0.0",
+  "description": "Search Panama's condominium laws, articles, owner guides and public building directory.",
+  "author": {
+    "name": "Tech Gardeners"
+  },
+  "homepage": "https://oyeph.com/en/mcp",
+  "repository": "https://github.com/techgardeners/oyeph-mcp",
+  "keywords": [
+    "panama",
+    "property",
+    "condominiums",
+    "mcp"
+  ],
+  "logo": "assets/icon.png"
+}

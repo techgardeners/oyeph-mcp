@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oyeph": {
+      "type": "streamableHttp",
+      "url": "https://oyeph.com/mcp"
+    }
+  }
+}
