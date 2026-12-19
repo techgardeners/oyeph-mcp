@@ -105,3 +105,7 @@ Only public information is accessible. The server cannot read member accounts, p
 [Privacy](https://oyeph.com/en/privacidad) · [Privacidad](https://oyeph.com/es/privacidad) · [Contact](https://oyeph.com/en/contacto) · [Public tool definitions](https://oyeph.com/.well-known/mcp/server-card.json)
 
 To check the connection using Node.js 22 or later, run `node check.mjs`. It initializes MCP, lists the tools and checks a public search. A browser requesting HTML opens the setup guide. A plain GET can return 405 because MCP queries use POST.
+
+## Rights
+
+All rights reserved. The hosted MCP endpoint is free to use for public queries. This repository does not grant an open-source license. Third-party publications and trademarks remain subject to their respective rights.
