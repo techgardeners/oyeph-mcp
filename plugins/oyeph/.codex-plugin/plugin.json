@@ -1,0 +1,27 @@
+{
+  "name": "oyeph",
+  "version": "1.0.0",
+  "description": "Research shared building issues in Panama. Find guides for property owners, check original legislation and documented amendments, and look up public building listings by name, area or developer. Answers can cite public sources in Spanish and English. Legal texts stay in Spanish. Check editorial warnings and official publications before relying on an answer.",
+  "author": {
+    "name": "Tech Gardeners",
+    "url": "https://oyeph.com"
+  },
+  "interface": {
+    "displayName": "¡oyePH!",
+    "shortDescription": "Panama condo laws and guides",
+    "longDescription": "Research shared building issues in Panama. Find guides for property owners, check original legislation and documented amendments, and look up public building listings by name, area or developer. Answers can cite public sources in Spanish and English. Legal texts stay in Spanish. Check editorial warnings and official publications before relying on an answer.",
+    "developerName": "Tech Gardeners",
+    "category": "Education & Research",
+    "websiteURL": "https://oyeph.com/en/mcp",
+    "supportURL": "https://oyeph.com/en/contacto",
+    "privacyPolicyURL": "https://oyeph.com/en/privacidad",
+    "termsOfServiceURL": "https://oyeph.com/en/privacidad",
+    "brandColor": "#873549",
+    "defaultPrompt": [
+      "Find the owner guide on enclosing a balcony and link to the source.",
+      "Show Article 32 of Law 284 and its documented amendments.",
+      "Find public PH listings in El Cangrejo for Grupo Rical."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

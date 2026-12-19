@@ -1,0 +1,20 @@
+{
+  "name": "oyeph",
+  "interface": {
+    "displayName": "¡oyePH!"
+  },
+  "plugins": [
+    {
+      "name": "oyeph",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oyeph"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

@@ -52,6 +52,15 @@ Merge the `oyeph` entry in [mcp.json](mcp.json) into your project's `.cursor/mcp
 
 ### Codex
 
+Install from the project’s own marketplace with a recent Codex CLI.
+
+```sh
+codex plugin marketplace add https://github.com/techgardeners/oyeph-mcp.git
+codex plugin add oyeph@oyeph
+```
+
+Alternatively, configure the same server directly in `config.toml`.
+
 ```toml
 [mcp_servers.oyeph]
 url = "https://oyeph.com/mcp"
