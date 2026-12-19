@@ -66,6 +66,12 @@ Alternatively, configure the same server directly in `config.toml`.
 url = "https://oyeph.com/mcp"
 ```
 
+### Kiro
+
+[Add to Kiro](https://kiro.dev/launch/mcp/add?name=oyeph&config=%7B%22url%22%3A%22https%3A%2F%2Foyeph.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Review the endpoint before confirming. The link leaves tool approvals under your control.
+
 ### VS Code
 
 In `.vscode/mcp.json`, add the server to the `servers` object.
